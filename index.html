@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chess Principles</title>
 <meta name="description" content="35+ principii clasice de șah, exersate ca puzzle-uri, plus joc live contra calculatorului.">
-<meta name="theme-color" content="#9c6b1f">
+<meta name="theme-color" content="#101d22">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -17,16 +17,16 @@
 <body>
 <style>
 :root{
-  --bg:#e8f0fa;
-  --surface:#f6f9fe;
-  --surface-2:#d3e4f7;
+  --bg:#edf2f8;
+  --surface:#ffffff;
+  --surface-2:#dde8f3;
   --text:#1b2633;
-  --text-dim:#5a6b7d;
-  --accent:#2f5d8c;
+  --text-dim:#55667a;
+  --accent:#245c9c;
   --accent-soft:#cfe1f6;
   --on-accent:#ffffff;
-  --board-light:#f0d9b5;
-  --board-dark:#b58863;
+  --board-light:#e5ecf1;
+  --board-dark:#708daa;
   --good:#2f8f5b;
   --good-soft:#dff1e6;
   --bad:#c0392b;
@@ -41,16 +41,16 @@
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="blue"]):not([data-theme="light"]):not([data-theme="sepia"]):not([data-theme="dark"]):not([data-theme="midnight"]):not([data-theme="forest"]){
-    --bg:#0f1824;
-    --surface:#172334;
-    --surface-2:#1f3047;
-    --text:#e6eef8;
-    --text-dim:#93a5bb;
-    --accent:#7fb0e6;
-    --accent-soft:#213a58;
-    --on-accent:#0b1a2b;
-    --board-light:#d9bf98;
-    --board-dark:#9a7352;
+    --bg:#101d22;
+    --surface:#192a30;
+    --surface-2:#223940;
+    --text:#e8f0ee;
+    --text-dim:#9bb0b0;
+    --accent:#c8f36e;
+    --accent-soft:#27402c;
+    --on-accent:#0e1a10;
+    --board-light:#e7dfc7;
+    --board-dark:#668477;
     --good:#5cc28c;
     --good-soft:#17321f;
     --bad:#ee7d70;
@@ -60,21 +60,21 @@
     --lastmove-fill-dark:#bfae3c;
     --check:#f0913c;
     --check-fill:rgba(240,145,60,.4);
-    --border:#2a3b52;
+    --border:#2c4047;
     --shadow:0 2px 6px rgba(0,0,0,.3), 0 10px 28px rgba(0,0,0,.4);
   }
 }
 :root[data-theme="navy"]{
-  --bg:#0f1824;
-  --surface:#172334;
-  --surface-2:#1f3047;
-  --text:#e6eef8;
-  --text-dim:#93a5bb;
-  --accent:#7fb0e6;
-  --accent-soft:#213a58;
-  --on-accent:#0b1a2b;
-  --board-light:#d9bf98;
-  --board-dark:#9a7352;
+  --bg:#101d22;
+  --surface:#192a30;
+  --surface-2:#223940;
+  --text:#e8f0ee;
+  --text-dim:#9bb0b0;
+  --accent:#c8f36e;
+  --accent-soft:#27402c;
+  --on-accent:#0e1a10;
+  --board-light:#e7dfc7;
+  --board-dark:#668477;
   --good:#5cc28c;
   --good-soft:#17321f;
   --bad:#ee7d70;
@@ -84,21 +84,21 @@
   --lastmove-fill-dark:#bfae3c;
   --check:#f0913c;
   --check-fill:rgba(240,145,60,.4);
-  --border:#2a3b52;
+  --border:#2c4047;
   --shadow:0 2px 6px rgba(0,0,0,.3), 0 10px 28px rgba(0,0,0,.4);
 }
 :root[data-theme="dark"]{
-  --bg:#181a16;
-  --surface:#212319;
-  --surface-2:#282a20;
+  --bg:#1d1d1a;
+  --surface:#292923;
+  --surface-2:#33332b;
   --text:#ece8db;
-  --text-dim:#a5a190;
-  --accent:#d3a94e;
-  --accent-soft:#3a3018;
+  --text-dim:#aaa593;
+  --accent:#e3b85e;
+  --accent-soft:#3d3419;
   --on-accent:#1d1606;
   --lastmove-fill-dark:rgba(224,177,58,.28);
-  --board-light:#4a4a3c;
-  --board-dark:#33452c;
+  --board-light:#e8dfc7;
+  --board-dark:#77784e;
   --good:#59b787;
   --good-soft:#1e3327;
   --bad:#e0776a;
@@ -107,21 +107,21 @@
   --lastmove-fill:rgba(224,177,58,.28);
   --check:#e2872f;
   --check-fill:rgba(226,135,47,.3);
-  --border:#3a3c30;
+  --border:#3d3d33;
   --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.4);
 }
 :root[data-theme="sepia"]{
-  --bg:#f6f4ee;
-  --surface:#ffffff;
-  --surface-2:#efece2;
+  --bg:#f3eee2;
+  --surface:#fff9ed;
+  --surface-2:#eadfc8;
   --text:#20221d;
   --text-dim:#6b6a5e;
-  --accent:#9c6b1f;
+  --accent:#85551d;
   --accent-soft:#f0e2c5;
-  --on-accent:#2a1d05;
+  --on-accent:#fff9ed;
   --lastmove-fill-dark:rgba(224,177,58,.35);
-  --board-light:#eee7d6;
-  --board-dark:#7c8f6a;
+  --board-light:#eee2c9;
+  --board-dark:#83916c;
   --good:#2f8f5b;
   --good-soft:#e1f2e7;
   --bad:#c0392b;
@@ -130,21 +130,21 @@
   --lastmove-fill:rgba(224,177,58,.35);
   --check:#e0761f;
   --check-fill:rgba(224,118,31,.35);
-  --border:#ddd8c8;
+  --border:#ddd3bd;
   --shadow:0 1px 2px rgba(30,28,20,.06), 0 8px 24px rgba(30,28,20,.08);
 }
 :root[data-theme="light"]{
-  --bg:#f8f9fb;
-  --surface:#ffffff;
-  --surface-2:#eef0f4;
+  --bg:#f1f3ee;
+  --surface:#fffefa;
+  --surface-2:#e6eae0;
   --text:#1a1d23;
-  --text-dim:#666d7a;
-  --accent:#2563eb;
-  --accent-soft:#dbeafe;
+  --text-dim:#5f665f;
+  --accent:#17685d;
+  --accent-soft:#d4ebe5;
   --on-accent:#ffffff;
   --lastmove-fill-dark:rgba(245,158,11,.3);
-  --board-light:#f0f2f6;
-  --board-dark:#7c93b8;
+  --board-light:#e9e9d4;
+  --board-dark:#688e7b;
   --good:#16a34a;
   --good-soft:#dcfce7;
   --bad:#dc2626;
@@ -153,21 +153,21 @@
   --lastmove-fill:rgba(245,158,11,.3);
   --check:#ea580c;
   --check-fill:rgba(234,88,12,.3);
-  --border:#dde1e8;
+  --border:#d9ddd2;
   --shadow:0 1px 2px rgba(20,25,35,.06), 0 8px 24px rgba(20,25,35,.08);
 }
 :root[data-theme="midnight"]{
-  --bg:#0a0b0f;
-  --surface:#12141a;
-  --surface-2:#181b22;
-  --text:#e4e6eb;
-  --text-dim:#8b93a5;
-  --accent:#5b9dd9;
-  --accent-soft:#1a2c3d;
-  --on-accent:#08131f;
+  --bg:#101321;
+  --surface:#1a2033;
+  --surface-2:#232b42;
+  --text:#e4e6ee;
+  --text-dim:#929bb0;
+  --accent:#99bcff;
+  --accent-soft:#22304f;
+  --on-accent:#0b1428;
   --lastmove-fill-dark:rgba(234,179,8,.25);
-  --board-light:#2a2d38;
-  --board-dark:#1f3a52;
+  --board-light:#e1e4ee;
+  --board-dark:#566b8d;
   --good:#4ade80;
   --good-soft:#14291c;
   --bad:#f87171;
@@ -176,21 +176,21 @@
   --lastmove-fill:rgba(234,179,8,.25);
   --check:#fb923c;
   --check-fill:rgba(251,146,60,.28);
-  --border:#252831;
+  --border:#2b3350;
   --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.5);
 }
 :root[data-theme="forest"]{
-  --bg:#0f1a13;
-  --surface:#16241a;
-  --surface-2:#1c2e20;
+  --bg:#10231b;
+  --surface:#1b3328;
+  --surface-2:#244034;
   --text:#e6ede8;
-  --text-dim:#93a89a;
-  --accent:#5bbd7a;
-  --accent-soft:#1e3524;
-  --on-accent:#0b1a10;
+  --text-dim:#9ab0a2;
+  --accent:#91dca8;
+  --accent-soft:#1f3d2b;
+  --on-accent:#0b1d12;
   --lastmove-fill-dark:rgba(212,185,94,.28);
-  --board-light:#3a4a3a;
-  --board-dark:#26402c;
+  --board-light:#dce6cd;
+  --board-dark:#537b60;
   --good:#7fd99a;
   --good-soft:#1a3324;
   --bad:#e88a7d;
@@ -199,7 +199,7 @@
   --lastmove-fill:rgba(212,185,94,.28);
   --check:#e0955a;
   --check-fill:rgba(224,149,90,.3);
-  --border:#28382c;
+  --border:#2b4638;
   --shadow:0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.45);
 }
 *{box-sizing:border-box;}
@@ -1011,6 +1011,198 @@ body.desk-board.stats-page-active .wrap{max-width:960px;}
   body.desk-board #openToTest,body.desk-board #openToStats,body.desk-board #openToH2H,body.desk-board #openToAsm{display:none !important;}
   body.desk-board .open-play-row{grid-template-columns:repeat(3,1fr);}
 }
+/* ===== STRAT DE DESIGN „Studio de șah" (ghid design, 21 dec 2026) =====
+   Se adaugă la sfârșitul blocului <style>. Nu redenumește nimic: doar suprascrie aspectul. */
+:root{
+  --font-titlu:Georgia,'Fraunces','Times New Roman',serif;
+  --font-text:system-ui,-apple-system,'Segoe UI','Public Sans',Roboto,sans-serif;
+  --raza-card:20px; --raza-ctrl:12px;
+}
+body{font-family:var(--font-text); font-size:16px; line-height:1.5; -webkit-font-smoothing:antialiased;}
+h1,h2,h3,.hint-panel .hint-title,.feedback .verdict,.settings-modal h3{font-family:var(--font-titlu); letter-spacing:-.01em;}
+h1{font-size:clamp(2.25rem,6vw,4rem); line-height:1.05;}
+.content-card h2{font-size:clamp(1.5rem,3.4vw,2.25rem); line-height:1.15;}
+
+/* carduri */
+.board-card,.content-card,.settings-modal{border-radius:var(--raza-card);}
+.board-card,.content-card{background:var(--surface); box-shadow:var(--shadow); border:1px solid var(--border);}
+.board-card{padding:14px;}
+.board{border-radius:14px; border:0; box-shadow:0 0 0 1px var(--border), 0 10px 30px rgba(0,0,0,.18);}
+
+/* etichete */
+.eyebrow{font-family:var(--font-text); font-size:.78rem; font-weight:700; letter-spacing:.12em; color:var(--accent);}
+.status-line{background:var(--surface-2); border-radius:var(--raza-ctrl); color:var(--text-dim); font-size:.9rem;}
+.status-line b{color:var(--accent);}
+
+/* butoane: principal = accent cu text închis; secundar = contur */
+button.btn{border-radius:var(--raza-ctrl); min-height:44px; background:transparent; color:var(--text);
+  box-shadow:inset 0 0 0 1.5px var(--border); font-weight:600; transition:background .15s, box-shadow .15s, transform .05s;}
+button.btn:hover{background:var(--surface-2); filter:none; box-shadow:inset 0 0 0 1.5px var(--accent);}
+button.btn:active{transform:translateY(1px);}
+button.btn.primary{background:var(--accent); color:var(--on-accent); box-shadow:none; border-radius:var(--raza-ctrl);}
+button.btn.primary:hover{background:var(--accent); filter:brightness(1.07); box-shadow:none;}
+button.btn.hint-btn{background:transparent; color:var(--accent); box-shadow:inset 0 0 0 1.5px var(--accent);}
+button.btn:disabled{opacity:.5; cursor:not-allowed; box-shadow:inset 0 0 0 1.5px var(--border); background:transparent; color:var(--text-dim);}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent); outline-offset:2px;}
+
+/* indiciu și feedback */
+.hint-panel{background:var(--accent-soft); border:1px solid var(--accent); border-radius:var(--raza-ctrl);}
+.feedback{border-radius:var(--raza-ctrl);}
+.feedback.ok{background:var(--good-soft); color:var(--good); border:1.5px solid var(--good);}
+.feedback.bad{background:var(--bad-soft); color:var(--bad); border:1.5px solid var(--bad);}
+
+/* tabla: stări distincte (contur + culoare, nu doar culoare) */
+.sq.selected{box-shadow:inset 0 0 0 3px var(--accent);}
+.sq.legal::after{background:rgba(16,29,34,.30);}
+.sq.hl-good{box-shadow:inset 0 0 0 3px var(--good);}
+.sq.hl-bad{box-shadow:inset 0 0 0 3px var(--bad);}
+.sq.king-check{box-shadow:inset 0 0 0 4px var(--check);}
+.sq.king-mate{box-shadow:inset 0 0 0 4px var(--bad);}
+
+/* navigare telefon */
+.tabbar{background:var(--surface); border-top:1px solid var(--border); box-shadow:0 -6px 24px rgba(0,0,0,.14);}
+.tabbar button{border-radius:var(--raza-ctrl); font-weight:600;}
+.tabbar button.active{background:var(--accent-soft); color:var(--accent);}
+.subnav .quiz-chip,.quiz-chip{border-radius:999px;}
+
+/* navigare laptop */
+.sidenav button{border-radius:var(--raza-ctrl);}
+.sidenav button:hover{background:var(--surface-2);}
+.sidenav button.active{background:var(--accent-soft); color:var(--accent);}
+
+/* Acasă */
+.home-tile{background:var(--surface); border-radius:var(--raza-card); box-shadow:inset 0 0 0 1px var(--border); transition:box-shadow .15s, transform .1s;}
+.home-tile:hover{box-shadow:inset 0 0 0 1.5px var(--accent);}
+.home-tile:active{transform:scale(.985);}
+.home-tile:first-child{background:var(--accent); color:var(--on-accent); box-shadow:none;}
+.home-bar{background:var(--surface-2); height:10px; border-radius:999px;}
+.home-bar span{background:var(--accent); border-radius:999px;}
+
+/* setări și ferestre */
+.settings-overlay{background:rgba(6,12,14,.6); backdrop-filter:blur(3px);}
+.settings-modal{background:var(--surface); border:1px solid var(--border); box-shadow:0 24px 60px rgba(0,0,0,.4);}
+.settings-row label{color:var(--text-dim);}
+.theme-swatch.active{outline:3px solid var(--accent); outline-offset:2px;}
+select,input[type=text]{border-radius:10px;}
+
+/* telefon: tabla pe toată lățimea utilă */
+@media (max-width:760px){
+  body{padding-inline:10px;}
+  .board-card{padding:10px; border-radius:var(--raza-card);}
+  .board-outer{max-width:none;}
+  .tabbar{padding-bottom:calc(6px + env(safe-area-inset-bottom));}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important; animation:none !important;}}
+
+/* ===== AERISIRE TABLĂ (21 dec 2026) =====
+   Numele de pe pătrate (a8, b8…) rămân, dar mai mici și mai discrete.
+   Piesele sunt puțin mai mici, cu contur subțire, iar în jurul tablei e mai mult spațiu. */
+.board .sq .coord-sq{font-size:clamp(.5rem,2.2cqw,.64rem); font-weight:600; opacity:.7; top:3px; left:4px;}
+.board.flipped .sq .coord-sq{display:block; font-size:clamp(.5rem,2.2cqw,.64rem); font-weight:600; opacity:.7;}
+.sq .coord{font-weight:600; opacity:.85; font-size:clamp(.55rem,2.3cqw,.74rem);}
+.board-outer .piece{font-size:calc(100cqw / 8 * .8);}
+.piece.pw{text-shadow:-1.4px -1.4px 0 #23211a,1.4px -1.4px 0 #23211a,-1.4px 1.4px 0 #23211a,1.4px 1.4px 0 #23211a,0 2px 3px rgba(0,0,0,.35);}
+.piece.pb{text-shadow:-.9px -.9px 0 #f4f2e8,.9px -.9px 0 #f4f2e8,-.9px .9px 0 #f4f2e8,.9px .9px 0 #f4f2e8;}
+.sq.legal::after{width:24%; height:24%; background:rgba(16,29,34,.22);}
+.sq.selected{box-shadow:inset 0 0 0 2.5px var(--accent);}
+.board{box-shadow:0 0 0 1px var(--border), 0 14px 40px rgba(0,0,0,.14);}
+.board-card{padding:22px; gap:18px;}
+.board-outer{max-width:640px;}
+@media (max-width:760px){
+  .board-card{padding:16px; gap:14px;}
+  .board-outer{max-width:none;}
+}
+
+/* tabla de lecții: fără nume pe fiecare pătrat în diagramele mici */
+.diagram-board .sq .coord-sq{display:none !important;}
+.board .sq .coord-sq{font-size:clamp(.58rem,2.4cqw,.74rem); font-weight:700; opacity:.85;}
+.board.flipped .sq .coord-sq{font-size:clamp(.58rem,2.4cqw,.74rem); font-weight:700; opacity:.85;}
+
+/* ===== STILURI TABLĂ ȘI PIESE (alese din Setări) ===== */
+.opt-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(88px,1fr)); gap:8px;}
+.opt-btn{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; min-height:44px; padding:8px 6px; border:0; border-radius:12px;
+  background:transparent; box-shadow:inset 0 0 0 1.5px var(--border); color:var(--text); font:inherit; font-size:.78rem; font-weight:600; cursor:pointer; text-align:center;}
+.opt-btn:hover{box-shadow:inset 0 0 0 1.5px var(--accent);}
+.opt-btn.active{box-shadow:inset 0 0 0 2.5px var(--accent); background:var(--accent-soft);}
+.mini-board{width:44px; height:44px; border-radius:8px; background:conic-gradient(var(--l) 25%, var(--d) 0 50%, var(--l) 0 75%, var(--d) 0);}
+.mini-board.tema{background:linear-gradient(135deg, var(--accent) 50%, var(--surface-2) 50%);}
+.mini-shape{display:grid; grid-template-columns:repeat(2,22px); grid-auto-rows:22px; overflow:hidden;}
+.mini-shape i{display:block; background:var(--board-light);}
+.mini-shape i:nth-child(2),.mini-shape i:nth-child(3){background:var(--board-dark);}
+.mini-shape.clasic{border-radius:10px;}
+.mini-shape.patrat{border-radius:0;}
+.mini-shape.linii i{border:.5px solid rgba(0,0,0,.3);}
+.mini-shape.placi{overflow:visible;}
+.mini-shape.placi i{border-radius:7px; border:1.5px solid var(--surface);}
+.pv-row{display:flex; border-radius:8px; overflow:hidden;}
+.pv{width:30px; height:30px; display:flex; align-items:center; justify-content:center;}
+.pv.l{background:var(--board-light);} .pv.d{background:var(--board-dark);}
+.opt-btn .piece{font-size:24px !important; line-height:1;}
+
+/* forme de tablă */
+[data-board-shape="patrat"] .board:not(.diagram-board){border-radius:0; box-shadow:0 0 0 1px var(--border);}
+[data-board-shape="linii"] .board:not(.diagram-board) .sq{border:.5px solid rgba(0,0,0,.28);}
+[data-board-shape="placi"] .board:not(.diagram-board){border-radius:0; box-shadow:none; overflow:visible;}
+[data-board-shape="placi"] .board:not(.diagram-board) .sq{border-radius:9px; border:1.5px solid var(--surface);}
+
+/* stiluri de piese (sunt aceleași forme, cu alte culori, contururi și mărimi) */
+[data-pieces="plat"] .piece.pw{color:#ffffff; text-shadow:-1.5px -1.5px 0 #111,1.5px -1.5px 0 #111,-1.5px 1.5px 0 #111,1.5px 1.5px 0 #111;}
+[data-pieces="plat"] .piece.pb{color:#111111; text-shadow:none;}
+[data-pieces="contur"] .piece.pw{color:#ffffff; text-shadow:none;}
+[data-pieces="contur"] .piece.pb{color:transparent; -webkit-text-stroke:1.3px #111; text-shadow:none;}
+[data-pieces="lemn"] .piece.pw{color:#f6e3bd; text-shadow:-1px -1px 0 #6b4426,1px -1px 0 #6b4426,-1px 1px 0 #6b4426,1px 1px 0 #6b4426,0 2px 3px rgba(60,30,10,.35);}
+[data-pieces="lemn"] .piece.pb{color:#3b2314; text-shadow:-.6px -.6px 0 #d7b27a,.6px -.6px 0 #d7b27a,-.6px .6px 0 #d7b27a,.6px .6px 0 #d7b27a;}
+[data-pieces="aur"] .piece.pw{color:#ffd36b; text-shadow:-1px -1px 0 #5a3b00,1px -1px 0 #5a3b00,-1px 1px 0 #5a3b00,1px 1px 0 #5a3b00,0 2px 4px rgba(90,59,0,.4);}
+[data-pieces="aur"] .piece.pb{color:#1b1308; text-shadow:-.8px -.8px 0 #ffd36b,.8px -.8px 0 #ffd36b,-.8px .8px 0 #ffd36b,.8px .8px 0 #ffd36b;}
+[data-pieces="neon"] .piece.pw{color:#7df9ff; text-shadow:0 0 5px #00c8ff,0 0 11px rgba(0,200,255,.7);}
+[data-pieces="neon"] .piece.pb{color:#ff6ad5; text-shadow:0 0 5px #ff2bb8,0 0 11px rgba(255,43,184,.7);}
+[data-pieces="echipe"] .piece.pw{color:#8fd0ff; text-shadow:-1px -1px 0 #0b2a44,1px -1px 0 #0b2a44,-1px 1px 0 #0b2a44,1px 1px 0 #0b2a44;}
+[data-pieces="echipe"] .piece.pb{color:#ff8a7d; text-shadow:-1px -1px 0 #3a0f0b,1px -1px 0 #3a0f0b,-1px 1px 0 #3a0f0b,1px 1px 0 #3a0f0b;}
+[data-pieces="mari"] .board-outer .piece{font-size:calc(100cqw / 8 * .9);}
+
+/* ===== TABLĂ MARE (ecran complet) ===== */
+.fs-row{display:flex; justify-content:flex-end; margin-bottom:-4px;}
+.fs-btn{display:inline-flex; align-items:center; gap:6px; min-height:40px; padding:6px 14px; border:0; border-radius:12px; background:transparent; color:var(--text);
+  box-shadow:inset 0 0 0 1.5px var(--border); font:inherit; font-size:.85rem; font-weight:600; cursor:pointer;}
+.fs-btn:hover{box-shadow:inset 0 0 0 1.5px var(--accent);}
+html.fs-lock,html.fs-lock body{overflow:hidden;}
+.board-card.fs-on{position:fixed; inset:0; z-index:300; width:100vw; height:100vh; height:100dvh; max-width:none; margin:0; border:0; border-radius:0; box-shadow:none; background:var(--bg);
+  padding:max(10px,env(safe-area-inset-top)) 12px max(10px,env(safe-area-inset-bottom)); overflow:auto; justify-content:center; gap:10px; align-self:auto;}
+.board-card.fs-on > *{width:100%; max-width:100%;}
+.board-card.fs-on .fs-row{flex:0 0 auto;}
+
+/* laptop: tabla nu depășește cardul */
+body.desk-board .board-card{padding:14px; gap:14px;}
+body.desk-board .board-card .board-outer,body.desk-board #openingsContainer .board-card .board-outer{max-width:100% !important;}
+body.desk-board .board-card.fs-on{padding:12px;}
+body .board-card.fs-on .board-outer,body.desk-board .board-card.fs-on .board-outer,body.desk-board #openingsContainer .board-card.fs-on .board-outer{width:min(100%, calc(100vh - 210px), calc(100dvh - 210px)) !important; max-width:none !important; min-width:240px; margin-inline:auto;}
+
+/* ecran complet: bate fixarea din stânga de pe laptop */
+html body .board-card.fs-on,html body.desk-board .board-card.fs-on{position:fixed !important; top:0 !important; left:0 !important; right:0 !important; bottom:0 !important; width:100vw !important; height:100vh !important; height:100dvh !important; max-width:none !important; max-height:none !important; z-index:300 !important; border-radius:0 !important; overflow:auto !important; padding:max(12px,env(safe-area-inset-top)) 16px max(12px,env(safe-area-inset-bottom)) !important;}
+
+/* ecran complet: fără tăiere sus când conținutul e mai înalt decât ecranul (centrare cu margini automate, nu justify-content:center) */
+html body .board-card.fs-on,html body.desk-board .board-card.fs-on{justify-content:flex-start !important; gap:10px;}
+.board-card.fs-on > :first-child{margin-top:auto;}
+.board-card.fs-on > :last-child{margin-bottom:auto;}
+.board-card.fs-on .open-fs{display:none !important;}
+html body .board-card.fs-on .board-outer,html body.desk-board .board-card.fs-on .board-outer,html body.desk-board #openingsContainer .board-card.fs-on .board-outer{width:min(100%, max(240px, calc(100vh - 270px)), max(240px, calc(100dvh - 270px))) !important; flex:0 0 auto;}
+.fs-row{position:sticky; top:0; z-index:5; background:inherit; padding-block:2px;}
+
+/* mesajul de pornire / sfârșit de linie: rând compact sub tablă, nu peste piese */
+.open-end{top:calc(100% + 8px) !important; bottom:auto; left:0; right:0; transform:none !important; flex-direction:row; flex-wrap:wrap; justify-content:center; align-items:center; gap:8px 12px; padding:10px 12px; border-radius:var(--raza-ctrl); border:1px solid var(--border); background:var(--surface); box-shadow:var(--shadow);}
+.open-end:not([hidden]){animation:none !important;}
+.open-end-note{display:none;}
+.open-end-title{font-size:1.05rem;}
+.open-end-btns{gap:8px; justify-content:center;}
+.open-end-btns button{min-height:40px; padding:6px 12px; font-size:.85rem;}
+
+/* ===== FILTRU CULOARE DESCHIDERI ===== */
+.open-side{grid-template-columns:repeat(3,1fr);}
+
+/* panoul de sfârșit (mat): și mai compact, lipit sub tablă */
+.open-end{top:calc(100% + 6px) !important; padding:6px 10px; gap:6px 10px; border-radius:10px; box-shadow:none;}
+.open-end-title{font-size:.95rem;}
+.open-end-btns button{min-height:34px; padding:4px 10px; font-size:.8rem;}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
@@ -1023,6 +1215,11 @@ body.desk-board.stats-page-active .wrap{max-width:960px;}
       <button type="button" data-lv="usor">Ușor<small>până la 8 mutări</small></button>
       <button type="button" data-lv="mediu">Mediu<small>9–12 mutări</small></button>
       <button type="button" data-lv="greu">Greu<small>13+ mutări</small></button>
+    </div>
+    <div class="open-level open-side" id="openSide" role="group" aria-label="Cu ce culoare joc">
+      <button type="button" data-side="all" class="active">Toate<small>ambele culori</small></button>
+      <button type="button" data-side="w">♙ Alb<small>joc cu albele</small></button>
+      <button type="button" data-side="b">♟ Negru<small>joc cu negrele</small></button>
     </div>
     <div class="open-pick-row">
       <select class="lang-select" id="openingSelect" aria-label="Deschiderea"></select>
@@ -1061,6 +1258,18 @@ body.desk-board.stats-page-active .wrap{max-width:960px;}
       <div class="settings-row">
         <label id="themeLabel">Temă</label>
         <div class="theme-grid" id="themeGrid"></div>
+      </div>
+      <div class="settings-row" id="optRowBoards">
+        <label>Tablă · culori</label>
+        <div class="opt-grid" id="optBoards"></div>
+      </div>
+      <div class="settings-row" id="optRowShapes">
+        <label>Tablă · formă</label>
+        <div class="opt-grid" id="optShapes"></div>
+      </div>
+      <div class="settings-row" id="optRowPieces">
+        <label>Piese</label>
+        <div class="opt-grid" id="optPieces"></div>
       </div>
       <div class="settings-row">
         <label id="langLabel">Limbă</label>
@@ -6273,8 +6482,31 @@ function openingsEndLabel(e){
 /* difficulty: complete lines (mate or queen captured) grouped by length; theory lines have no level */
 const OPEN_LEVELS={usor:[1,8], mediu:[9,12], greu:[13,999]};
 let openLevel="all";
+/* FILTRU CULOARE DESCHIDERI: Alb = deschideri jucate cu albele (Ruy Lopez, Italiană…), Negru = apărări (Siciliană, Franceză…, „acceptat/refuzat") */
+let openSide="all";
+try{ const sd=ppGet("principii-sah-deschideri-culoare"); if(sd==="w"||sd==="b") openSide=sd; }catch(e){}
+const OPEN_BLACK_RE=/Defen[cs]e|Indian(?! Attack)|Declined|Accepted|Latvian|Englund|Benko|Albin|Budapest|Counter|Dutch|Benoni|Slav|Sicilian|French|Caro|Scandinavian|Pirc|Modern|Philidor|Alekhine|Nimzowitsch|Petrov|Owen|Borg|Rat |Hippopotamus|St\. George|Elephant|Pterodactyl|Russian Game/i;
+function openingsSideOf(e){
+  if(e._side) return e._side;
+  const fam=String(e.en||e.op||"").split(":")[0].trim();
+  let s="w";
+  if(!/^Vienna Gambit/.test(fam) && (OPEN_BLACK_RE.test(fam) || /Ap\u0103rarea/.test(e.op||""))) s="b";
+  e._side=s; return s;
+}
+/* partea cu care joci: cea aleasă în filtru; fără filtru, partea care câștigă linia (la liniile de teorie, Albul) */
+function openingsMySide(i){ return openSide!=="all" ? openSide : (OPENINGS_DATA[i].winner||"w"); }
+function openingsSetSide(sd){
+  openSide=sd;
+  try{ ppSet("principii-sah-deschideri-culoare",sd); }catch(e){}
+  document.querySelectorAll("#openSide button").forEach(b=>b.classList.toggle("active",b.dataset.side===sd));
+  openingsFillSelect();
+  const sel=document.getElementById("openingSelect");
+  if(!openingsInLevel(OPENINGS_DATA[openIdx]) && sel.options.length) openingsSet(Number(sel.options[0].value),0);
+  else openingsSet(openIdx,0);
+}
 try{ const lv=ppGet("principii-sah-deschideri-nivel"); if(lv==="all"||OPEN_LEVELS[lv]) openLevel=lv; }catch(e){}
 function openingsInLevel(e){
+  if(openSide!=="all" && openingsSideOf(e)!==openSide) return false;
   if(openLevel==="all") return true;
   if(e.end==="theory") return false;
   const n=Math.ceil(e.moves.length/2), r=OPEN_LEVELS[openLevel];
@@ -6597,7 +6829,7 @@ function openingsSet(i,s){
   const sel=document.getElementById("openingSelect");
   if(sel) sel.value=String(i);
   /* joci mereu partea care câștigă linia (la liniile de teorie, Albul) */
-  openUserSide=OPENINGS_DATA[i].winner||"w";
+  openUserSide=openingsMySide(i);
   openingsSetStep(s);
 }
 function openingsAuto(){
@@ -6667,7 +6899,7 @@ function openingsRestoreState(){
   openIdx=i;
   openStep=Math.max(0,Math.min(Number(st.s)||0,OPENINGS_DATA[i].moves.length));
   openMode=st.m==="play"?"play":"view";
-  openUserSide=OPENINGS_DATA[i].winner||"w";
+  openUserSide=openingsMySide(i);
   /* a line restored at its end was already counted; one restored halfway is not a full "parcurgere" */
   openDoneCounted=openStep>=OPENINGS_DATA[i].moves.length;
   openViewOk=openStep===0;
@@ -7643,6 +7875,11 @@ function openingsEnter(){
       if(b){ openingsSetLevel(b.dataset.lv); openingsShowPrompt(); }
     });
     document.querySelectorAll("#openLevel button").forEach(b=>b.classList.toggle("active",b.dataset.lv===openLevel));
+    document.getElementById("openSide").addEventListener("click",(ev)=>{
+      const b=ev.target.closest("button[data-side]");
+      if(b){ openingsSetSide(b.dataset.side); openingsShowPrompt(); }
+    });
+    document.querySelectorAll("#openSide button").forEach(b=>b.classList.toggle("active",b.dataset.side===openSide));
     openBuilt=true;
   }
   openingsFillSelect();
@@ -10293,6 +10530,109 @@ if("serviceWorker" in navigator){
     }).catch(function(){});
   });
 }
+</script>
+<script>
+/* Coordonate doar pe margini: cifrele 1-8 pe coloana din stânga, literele a-h pe rândul de jos (se mută la rotirea tablei). */
+(function(){
+  function edge(board){
+    var fl=board.classList.contains("flipped"), lf=fl?"h":"a", br=fl?"8":"1";
+    board.querySelectorAll(".sq").forEach(function(sq){
+      var c=sq.querySelector(".coord-sq"), n=sq.dataset.sq; if(!c||!n) return;
+      var L=n[0]===lf, B=n[1]===br, t=(L&&B)?n:(L?n[1]:(B?n[0]:""));
+      if(c.textContent!==t) c.textContent=t;
+      var d=t?"":"none"; if(c.style.display!==d) c.style.display=d;
+    });
+  }
+  var pend=false;
+  function run(){ pend=false; document.querySelectorAll(".board:not(.diagram-board)").forEach(edge); }
+  function plan(){ if(!pend){ pend=true; requestAnimationFrame(run); } }
+  new MutationObserver(plan).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:["class"]});
+  plan();
+})();
+</script>
+<script>
+/* STILURI TABLĂ ȘI PIESE: alegerea se ține pe acest dispozitiv (localStorage) și nu atinge progresul. */
+(function(){
+  var BOARDS=[
+    {id:"tema",n:"Ca tema",l:null,d:null},
+    {id:"verde",n:"Verde clasic",l:"#eeeed2",d:"#769656"},
+    {id:"lemn",n:"Lemn",l:"#f0d9b5",d:"#b58863"},
+    {id:"albastru",n:"Albastru",l:"#dee3e6",d:"#8ca2ad"},
+    {id:"ardezie",n:"Ardezie",l:"#e8e8e8",d:"#7d8796"},
+    {id:"mov",n:"Mov",l:"#efe6f5",d:"#9a7bb5"},
+    {id:"cafea",n:"Cafea",l:"#e8d5b7",d:"#8b5a3c"},
+    {id:"marmura",n:"Marmură",l:"#f2f2f0",d:"#a9aeb3"},
+    {id:"noapte",n:"Noapte",l:"#8d97a8",d:"#3e4a63"},
+    {id:"menta",n:"Mentă",l:"#e6f4ea",d:"#5fa38a"},
+    {id:"coral",n:"Coral",l:"#f3e5d0",d:"#b0594a"}
+  ];
+  var SHAPES=[{id:"clasic",n:"Clasic"},{id:"patrat",n:"Pătrat"},{id:"linii",n:"Cu linii"},{id:"placi",n:"Plăci"}];
+  var PIECES=[{id:"clasic",n:"Clasic"},{id:"plat",n:"Plat"},{id:"contur",n:"Contur"},{id:"lemn",n:"Lemn"},{id:"aur",n:"Aur"},{id:"neon",n:"Neon"},{id:"echipe",n:"Echipe"},{id:"mari",n:"Mari"}];
+  var K={b:"sah-tabla-culori",s:"sah-tabla-forma",p:"sah-piese-stil"};
+  function get(k,d){ try{ return localStorage.getItem(k)||d; }catch(e){ return d; } }
+  function set(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
+  function ok(list,id,d){ return list.some(function(x){return x.id===id;})?id:d; }
+  var st={b:ok(BOARDS,get(K.b,"tema"),"tema"), s:ok(SHAPES,get(K.s,"clasic"),"clasic"), p:ok(PIECES,get(K.p,"clasic"),"clasic")};
+  function apply(){
+    var r=document.documentElement, b=BOARDS.filter(function(x){return x.id===st.b;})[0]||BOARDS[0];
+    if(b.l){ r.style.setProperty("--board-light",b.l); r.style.setProperty("--board-dark",b.d); }
+    else { r.style.removeProperty("--board-light"); r.style.removeProperty("--board-dark"); }
+    r.setAttribute("data-board-shape",st.s); r.setAttribute("data-pieces",st.p);
+  }
+  function btn(active,html,label,onclick){
+    var b=document.createElement("button"); b.type="button"; b.className="opt-btn"+(active?" active":"");
+    b.setAttribute("aria-pressed",active?"true":"false"); b.innerHTML=html+"<span>"+label+"</span>"; b.onclick=onclick; return b;
+  }
+  function render(){
+    var g=document.getElementById("optBoards"), s=document.getElementById("optShapes"), p=document.getElementById("optPieces");
+    if(!g||!s||!p) return;
+    g.innerHTML=""; s.innerHTML=""; p.innerHTML="";
+    BOARDS.forEach(function(x){
+      g.appendChild(btn(st.b===x.id,'<span class="mini-board'+(x.l?'':' tema')+'"'+(x.l?' style="--l:'+x.l+';--d:'+x.d+'"':'')+'></span>',x.n,function(){ st.b=x.id; set(K.b,x.id); apply(); render(); }));
+    });
+    SHAPES.forEach(function(x){
+      s.appendChild(btn(st.s===x.id,'<span class="mini-shape '+x.id+'"><i></i><i></i><i></i><i></i></span>',x.n,function(){ st.s=x.id; set(K.s,x.id); apply(); render(); }));
+    });
+    PIECES.forEach(function(x){
+      p.appendChild(btn(st.p===x.id,'<span class="pv-row" data-pieces="'+x.id+'"><span class="pv l"><span class="piece pw">\u2658</span></span><span class="pv d"><span class="piece pb">\u265E</span></span></span>',x.n,function(){ st.p=x.id; set(K.p,x.id); apply(); render(); }));
+    });
+  }
+  apply(); render();
+})();
+</script>
+<script>
+/* TABLĂ MARE: buton deasupra fiecărei table; deschide tabla pe tot ecranul (ecran complet real unde browserul permite, altfel peste toată pagina). */
+(function(){
+  var OPEN='\u26F6 <span>Tabl\u0103 mare</span>', CLOSE='\u2715 <span>\u00CEnchide</span>';
+  function exit(card){
+    if(card) card.classList.remove("fs-on");
+    document.querySelectorAll(".board-card.fs-on").forEach(function(c){ c.classList.remove("fs-on"); });
+    document.documentElement.classList.remove("fs-lock");
+    document.querySelectorAll(".fs-btn").forEach(function(b){ b.innerHTML=OPEN; });
+    if(document.fullscreenElement && document.exitFullscreen){ document.exitFullscreen().catch(function(){}); }
+  }
+  function enter(card){
+    card.classList.add("fs-on");
+    document.documentElement.classList.add("fs-lock");
+    var b=card.querySelector(".fs-btn"); if(b) b.innerHTML=CLOSE;
+    if(card.requestFullscreen){ card.requestFullscreen().catch(function(){}); }
+    window.scrollTo(0,0);
+  }
+  function addBtn(card){
+    if(card.querySelector(":scope > .fs-row")) return;
+    var row=document.createElement("div"); row.className="fs-row";
+    var b=document.createElement("button"); b.type="button"; b.className="fs-btn"; b.innerHTML=OPEN;
+    b.setAttribute("aria-label","Tabl\u0103 pe tot ecranul");
+    b.onclick=function(){ if(card.classList.contains("fs-on")) exit(card); else enter(card); };
+    row.appendChild(b); card.insertBefore(row,card.firstChild);
+  }
+  function scan(){ document.querySelectorAll(".board-card").forEach(addBtn); }
+  var pend=false;
+  new MutationObserver(function(){ if(!pend){ pend=true; requestAnimationFrame(function(){ pend=false; scan(); }); } }).observe(document.documentElement,{subtree:true,childList:true});
+  document.addEventListener("fullscreenchange",function(){ if(!document.fullscreenElement) exit(); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape" && document.querySelector(".board-card.fs-on")) exit(); });
+  scan();
+})();
 </script>
 </body>
 </html>

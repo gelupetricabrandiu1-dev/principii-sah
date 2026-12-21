@@ -1,4 +1,4 @@
-const CACHE_NAME = "principii-sah-v111";
+const CACHE_NAME = "principii-sah-v112";
 const CORE_ASSETS = [
   "./",
   "./index.html",
